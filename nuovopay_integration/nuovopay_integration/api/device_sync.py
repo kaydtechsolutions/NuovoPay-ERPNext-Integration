@@ -55,7 +55,7 @@ def sync_device(**kwargs):
                               "message": _("Device updated successfully"),
                               "device_name": doc.name
             }
-else:
+        else:
             # Create new device
               doc = frappe.new_doc("NuovoPay Device")
               doc.device_id = device_id
@@ -74,7 +74,7 @@ else:
                               "device_name": doc.name
             }
 
-except Exception as e:
+    except Exception as e:
         frappe.log_error(message=str(e), title="NuovoPay Device Sync Error")
         return {
                       "success": False,
@@ -99,12 +99,12 @@ def get_device_status(device_id):
                                         "success": True,
                                         "device": device
                       }
-else:
+        else:
             return {
                               "success": False,
                               "message": _("Device not found")
             }
-except Exception as e:
+    except Exception as e:
         return {
                       "success": False,
                       "message": str(e)

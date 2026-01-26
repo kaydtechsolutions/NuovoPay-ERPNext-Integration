@@ -1,0 +1,121 @@
+{
+      "actions": [],
+      "allow_rename": 1,
+      "autoname": "field:device_id",
+      "creation": "2024-01-01 00:00:00.000000",
+      "doctype": "DocType",
+      "engine": "InnoDB",
+      "field_order": [
+                "device_id",
+                "device_name",
+                "column_break_1",
+                "status",
+                "customer_section",
+                "customer",
+                "customer_name",
+                "column_break_2",
+                "sales_invoice",
+                "qr_section",
+                "qr_code_url",
+                "qr_code_html"
+      ],
+      "fields": [
+                {
+                              "fieldname": "device_id",
+                              "fieldtype": "Data",
+                              "in_list_view": 1,
+                              "in_standard_filter": 1,
+                              "label": "Device ID",
+                              "reqd": 1,
+                              "unique": 1
+                },
+                {
+                              "fieldname": "device_name",
+                              "fieldtype": "Data",
+                              "in_list_view": 1,
+                              "label": "Device Name"
+                },
+                {
+                              "fieldname": "column_break_1",
+                              "fieldtype": "Column Break"
+                },
+                {
+                              "default": "Active",
+                              "fieldname": "status",
+                              "fieldtype": "Select",
+                              "in_list_view": 1,
+                              "in_standard_filter": 1,
+                              "label": "Status",
+                              "options": "Active\nInactive\nLocked\nPending"
+                },
+                {
+                              "fieldname": "customer_section",
+                              "fieldtype": "Section Break",
+                              "label": "Customer Information"
+                },
+                {
+                              "fieldname": "customer",
+                              "fieldtype": "Link",
+                              "in_list_view": 1,
+                              "in_standard_filter": 1,
+                              "label": "Customer",
+                              "options": "Customer"
+                },
+                {
+                              "fieldname": "customer_name",
+                              "fieldtype": "Data",
+                              "label": "Customer Name",
+                              "read_only": 1
+                },
+                {
+                              "fieldname": "column_break_2",
+                              "fieldtype": "Column Break"
+                },
+                {
+                              "fieldname": "sales_invoice",
+                              "fieldtype": "Link",
+                              "label": "Sales Invoice",
+                              "options": "Sales Invoice"
+                },
+                {
+                              "fieldname": "qr_section",
+                              "fieldtype": "Section Break",
+                              "label": "QR Code"
+                },
+                {
+                              "fieldname": "qr_code_url",
+                              "fieldtype": "Data",
+                              "label": "QR Code URL"
+                },
+                {
+                              "fieldname": "qr_code_html",
+                              "fieldtype": "HTML",
+                              "label": "QR Code Display"
+                }
+      ],
+      "links": [],
+      "modified": "2024-01-01 00:00:00.000000",
+      "modified_by": "Administrator",
+      "module": "NuovoPay Integration",
+      "name": "NuovoPay Device",
+      "naming_rule": "By fieldname",
+      "owner": "Administrator",
+      "permissions": [
+                {
+                              "create": 1,
+                              "delete": 1,
+                              "email": 1,
+                              "export": 1,
+                              "print": 1,
+                              "read": 1,
+                              "report": 1,
+                              "role": "System Manager",
+                              "share": 1,
+                              "write": 1
+                }
+      ],
+      "sort_field": "modified",
+      "sort_order": "DESC",
+      "states": [],
+      "track_changes": 1
+}

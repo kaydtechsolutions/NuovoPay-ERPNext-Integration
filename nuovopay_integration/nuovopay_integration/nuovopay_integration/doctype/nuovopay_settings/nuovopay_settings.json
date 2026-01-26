@@ -1,0 +1,103 @@
+{
+      "actions": [],
+      "creation": "2024-01-01 00:00:00.000000",
+      "doctype": "DocType",
+      "engine": "InnoDB",
+      "field_order": [
+                "nuovopay_section",
+                "nuovopay_api_url",
+                "nuovopay_api_key",
+                "column_break_1",
+                "nuovopay_secret",
+                "payment_gateway_section",
+                "partner_code",
+                "api_username",
+                "column_break_2",
+                "api_password",
+                "qr_section",
+                "default_qr_code_url"
+      ],
+      "fields": [
+                {
+                              "fieldname": "nuovopay_section",
+                              "fieldtype": "Section Break",
+                              "label": "NuovoPay API Settings"
+                },
+                {
+                              "fieldname": "nuovopay_api_url",
+                              "fieldtype": "Data",
+                              "label": "NuovoPay API URL"
+                },
+                {
+                              "fieldname": "nuovopay_api_key",
+                              "fieldtype": "Password",
+                              "label": "NuovoPay API Key"
+                },
+                {
+                              "fieldname": "column_break_1",
+                              "fieldtype": "Column Break"
+                },
+                {
+                              "fieldname": "nuovopay_secret",
+                              "fieldtype": "Password",
+                              "label": "NuovoPay Secret"
+                },
+                {
+                              "fieldname": "payment_gateway_section",
+                              "fieldtype": "Section Break",
+                              "label": "Payment Gateway Settings (Golis)"
+                },
+                {
+                              "fieldname": "partner_code",
+                              "fieldtype": "Data",
+                              "label": "Partner Code"
+                },
+                {
+                              "fieldname": "api_username",
+                              "fieldtype": "Data",
+                              "label": "API Username"
+                },
+                {
+                              "fieldname": "column_break_2",
+                              "fieldtype": "Column Break"
+                },
+                {
+                              "fieldname": "api_password",
+                              "fieldtype": "Password",
+                              "label": "API Password"
+                },
+                {
+                              "fieldname": "qr_section",
+                              "fieldtype": "Section Break",
+                              "label": "QR Code Settings"
+                },
+                {
+                              "fieldname": "default_qr_code_url",
+                              "fieldtype": "Data",
+                              "label": "Default QR Code URL"
+                }
+      ],
+      "issingle": 1,
+      "links": [],
+      "modified": "2024-01-01 00:00:00.000000",
+      "modified_by": "Administrator",
+      "module": "NuovoPay Integration",
+      "name": "NuovoPay Settings",
+      "owner": "Administrator",
+      "permissions": [
+                {
+                              "create": 1,
+                              "delete": 1,
+                              "email": 1,
+                              "print": 1,
+                              "read": 1,
+                              "role": "System Manager",
+                              "share": 1,
+                              "write": 1
+                }
+      ],
+      "sort_field": "modified",
+      "sort_order": "DESC",
+      "states": [],
+      "track_changes": 1
+}

@@ -1,0 +1,17 @@
+[project]
+name = "nuovopay_integration"
+version = "1.0.0"
+description = "NuovoPay Integration for ERPNext"
+authors = [
+    {name = "KaydTech Solutions", email = "info@kaydtechsolutions.com"}
+    ]
+    requires-python = ">=3.10"
+    readme = "README.md"
+    license = {text = "MIT"}
+
+    [build-system]
+    requires = ["flit_core >=3.4,<4"]
+    build-backend = "flit_core.buildapi"
+
+    [tool.flit.module]
+    name = "nuovopay_integration"
